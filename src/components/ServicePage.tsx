@@ -4,7 +4,7 @@ import { FAQ } from "./FAQ";
 import { Glyph } from "./Glyph";
 import { Reveal } from "./motion";
 import { Portfolio } from "./Portfolio";
-import { Button, Container, Eyebrow, H1, H2, Mark, TextLink } from "./ui";
+import { Button, Container, Eyebrow, H1, H2, Mark } from "./ui";
 import { AiVideoShowreel, AppMockup, CreativeCarousel, CreativeWall, PremiereTicket, SilkBackdrop, StarButton, WebFlexBackdrop } from "./fx";
 
 const AI_VIDEO_IMAGES = Array.from({ length: 10 }, (_, i) => {
@@ -172,7 +172,6 @@ export function ServicePage({ slug }: { slug: ServiceSlug }) {
               light
               eyebrow="Portfolio"
               title={<>Selected creatives, <span className="text-white/55">in depth.</span></>}
-              aside={<TextLink href="/recents" light>All recents</TextLink>}
             />
             <CreativeCarousel />
           </Container>
@@ -183,7 +182,6 @@ export function ServicePage({ slug }: { slug: ServiceSlug }) {
             <SectionHead
               eyebrow="Portfolio"
               title={<>Selected {s.workLabel.toLowerCase() === "ai videos" ? "AI videos" : s.workLabel.toLowerCase()}.</>}
-              aside={<TextLink href="/recents">All recents</TextLink>}
             />
             <Portfolio service={slug} />
           </Container>

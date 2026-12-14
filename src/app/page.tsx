@@ -9,7 +9,7 @@ import {
 } from "@/components/fx";
 import { FAQ } from "@/components/FAQ";
 import { Reveal } from "@/components/motion";
-import { Button, Container, Eyebrow, H1, H2, Mark, TextLink } from "@/components/ui";
+import { Container, Eyebrow, H1, H2, Mark, TextLink } from "@/components/ui";
 import { stats } from "@/content/data";
 import { site } from "@/content/site";
 import { embedUrl } from "@/lib/media";
@@ -94,9 +94,6 @@ export default function Home() {
               </p>
               <div className="mt-9 flex flex-wrap gap-3">
                 <StarButton href="/contact">Book a call</StarButton>
-                <Button href="/recents" variant="outline-light">
-                  Explore our recents
-                </Button>
               </div>
               <ul className="mt-10 flex flex-wrap gap-2">
                 {TAGS.map((t) => (
@@ -209,7 +206,6 @@ export default function Home() {
             light
             eyebrow="Impact & Performance"
             title="Measured by impact, proven by execution."
-            aside={<TextLink href="/recents" light>Explore our recents</TextLink>}
           />
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {stats.map((s, i) => (

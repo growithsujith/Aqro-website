@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { CTA } from "@/components/blocks";
 import { Reveal } from "@/components/motion";
-import { Button, Container, Eyebrow, H1, H2, Mark } from "@/components/ui";
+import { Container, Eyebrow, H1, H2, Mark } from "@/components/ui";
 import { AboutBeamsBackdrop, ClientLoop, FounderCard, StarButton } from "@/components/fx";
 import { founders, teamGroups } from "@/content/data";
 
@@ -55,9 +55,6 @@ export default function AboutPage() {
               </p>
               <div className="mt-9 flex flex-wrap gap-4">
                 <StarButton href="/contact">Start a Project</StarButton>
-                <Button href="/recents" variant="outline-light">
-                  Explore our recents
-                </Button>
               </div>
             </Reveal>
           </div>
